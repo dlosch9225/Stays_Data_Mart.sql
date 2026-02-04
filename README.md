@@ -1,7 +1,7 @@
 
 # Stays Data Mart 📊
 
-SQL schema and seed data for a stays booking data mart (Portfolio Course – Phase 2).
+SQL schema and seed data for a stays booking data mart 
 
 ---
 
